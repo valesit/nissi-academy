@@ -9,6 +9,7 @@ export default function Footer() {
           <Link to="/">Home</Link>
           <Link to="/about">About</Link>
           <Link to="/programs">Programs</Link>
+          <Link to="/gallery">Gallery</Link>
           <Link to="/contact">Contact</Link>
         </nav>
         <p className="copyright">© {new Date().getFullYear()} Nissi Academy. All rights reserved.</p>

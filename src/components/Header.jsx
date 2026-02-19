@@ -5,6 +5,7 @@ const navLinks = [
   { to: '/', label: 'Home' },
   { to: '/about', label: 'About' },
   { to: '/programs', label: 'Programs' },
+  { to: '/gallery', label: 'Gallery' },
   { to: '/contact', label: 'Contact' },
 ]
 
@@ -128,7 +129,7 @@ export default function Header() {
           transition: max-height 0.3s ease;
         }
         .nav-open {
-          max-height: 320px;
+          max-height: 400px;
         }
         .nav-open ul {
           padding: var(--space-sm) 0;
